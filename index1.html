@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Frames</title>
+    <link rel="stylesheet" href="stiles.css">
+    <script>
+        function mostrarDatos() {
+            document.getElementById("datos").style.display = "block";
+        }
+
+        function ocultarDatos() {
+            document.getElementById("datos").style.display = "none";
+        }
+    </script>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- IZQUIERDA -->
+    <div class="izquierda">
+        <img src="mifoto.jpeg" class="imagen3d">
+        <h2>Información Personal</h2>
+    </div>
+
+    <!-- DERECHA -->
+    <div class="derecha">
+
+        <h1>Menú Principal</h1>
+
+        <button class="boton" onclick="mostrarDatos()">
+            Ver Datos del Estudiante
+        </button>
+
+        <div id="datos">
+
+            <!-- Título + botón al lado -->
+            <div class="encabezado-datos">
+                <h2>Datos del Estudiante</h2>
+
+                <button class="boton-volver" onclick="ocultarDatos()">
+                    Volver
+                </button>
+            </div>
+
+            <table class="tabla-datos">
+
+                <tr>
+                    <td>Unidad Educativa:</td>
+                    <td>Unidad Educativa "Francisco de Orellana"</td>
+                </tr>
+
+                <tr>
+                    <td>Nombre:</td>
+                    <td>Ingrid Jazmin Prieto Aviles  </td>
+                </tr>
+
+                <tr>
+                    <td>Curso:</td>
+                    <td>2ro Bachillerato Técnico</td>
+                </tr>
+
+                <tr>
+                    <td>Materia:</td>
+                    <td>Diseño y Desarrollo Web</td>
+                </tr>
+
+                <tr>
+                    <td>Edad:</td>
+                    <td>16 años</td>
+                </tr>
+
+                <tr>
+                    <td>Teléfono:</td>
+                    <td>+593986571556</td>
+                </tr>
+                 <tr>
+                    <td>Dirección</td>
+                    <td>Néstor Jiménez El Rancho</td>
+                </tr>
+
+              
+
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- BANNER INFERIOR -->
+<div class="banner">
+    UNIDAD EDUCATIVA FRANCISCO DE ORELLANA
+</div>
+
+</body>
+</html>
